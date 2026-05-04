@@ -1,0 +1,281 @@
+Year,Region,Job Sector,Average Salary
+2019,Jakarta,Technology,14423388.0
+2019,Jakarta,Finance,14050634.0
+2019,Jakarta,Healthcare,16081351.0
+2019,Jakarta,Education,10304572.0
+2019,Jakarta,Manufacturing,8234489.0
+2019,Jakarta,Retail,15958614.0
+2019,Jakarta,Agriculture,
+2019,West Java,Technology,12204212.0
+2019,West Java,Finance,14128519.0
+2019,West Java,Healthcare,7472471.0
+2019,West Java,Education,13526850.0
+2019,West Java,Manufacturing,7523669.0
+2019,West Java,Retail,10404852.0
+2019,West Java,Agriculture,7981505.0
+2019,East Java,Technology,6766891.0
+2019,East Java,Finance,9021373.0
+2019,East Java,Healthcare,9019877.0
+2019,East Java,Education,6344769.0
+2019,East Java,Manufacturing,12180351.0
+2019,East Java,Retail,3103355.0
+2019,East Java,Agriculture,4262752.0
+2019,Central Java,Technology,14784633.0
+2019,Central Java,Finance,10164789.0
+2019,Central Java,Healthcare,12695979.0
+2019,Central Java,Education,12305648.0
+2019,Central Java,Manufacturing,8743066.0
+2019,Central Java,Retail,13642490.0
+2019,Central Java,Agriculture,9113790.0
+2019,Bali,Technology,16919017.0
+2019,Bali,Finance,9221339.0
+2019,Bali,Healthcare,12889550.0
+2019,Bali,Education,6275709.0
+2019,Bali,Manufacturing,3084654.0
+2019,Bali,Retail,8147581.0
+2019,Bali,Agriculture,4954354.0
+2019,Sumatra,Technology,15804790.0
+2019,Sumatra,Finance,16363283.0
+2019,Sumatra,Healthcare,14041599.0
+2019,Sumatra,Education,11242680.0
+2019,Sumatra,Manufacturing,5428388.0
+2019,Sumatra,Retail,11916786.0
+2019,Sumatra,Agriculture,5663046.0
+2019,Kalimantan,Technology,15975252.0
+2019,Kalimantan,Finance,9999720.0
+2019,Kalimantan,Healthcare,13959014.0
+2019,Kalimantan,Education,9640913.0
+2019,Kalimantan,Manufacturing,6416664.0
+2019,Kalimantan,Retail,6385659.0
+2019,Kalimantan,Agriculture,6385357.0
+2019,Sulawesi,Technology,16184121.0
+2019,Sulawesi,Finance,5965689.0
+2019,Sulawesi,Healthcare,3068148.0
+2019,Sulawesi,Education,4825665.0
+2019,Sulawesi,Manufacturing,5745683.0
+2019,Sulawesi,Retail,14786331.0
+2019,Sulawesi,Agriculture,14392366.0
+2020,Jakarta,Technology,12659343.0
+2020,Jakarta,Finance,10678494.0
+2020,Jakarta,Healthcare,11547789.0
+2020,Jakarta,Education,13017885.0
+2020,Jakarta,Manufacturing,8264474.0
+2020,Jakarta,Retail,10663063.0
+2020,Jakarta,Agriculture,17793401.0
+2020,West Java,Technology,15920124.0
+2020,West Java,Finance,11287351.0
+2020,West Java,Healthcare,5570683.0
+2020,West Java,Education,7255706.0
+2020,West Java,Manufacturing,8985919.0
+2020,West Java,Retail,8835444.0
+2020,West Java,Agriculture,3435427.0
+2020,East Java,Technology,9013937.0
+2020,East Java,Finance,15733318.0
+2020,East Java,Healthcare,10795437.0
+2020,East Java,Education,5564406.0
+2020,East Java,Manufacturing,12164645.0
+2020,East Java,Retail,5941430.0
+2020,East Java,Agriculture,4485328.0
+2020,Central Java,Technology,9207780.0
+2020,Central Java,Finance,
+2020,Central Java,Healthcare,6349625.0
+2020,Central Java,Education,13621656.0
+2020,Central Java,Manufacturing,14672320.0
+2020,Central Java,Retail,
+2020,Central Java,Agriculture,6173149.0
+2020,Bali,Technology,11126231.0
+2020,Bali,Finance,14910361.0
+2020,Bali,Healthcare,4207657.0
+2020,Bali,Education,8162892.0
+2020,Bali,Manufacturing,6684942.0
+2020,Bali,Retail,11982447.0
+2020,Bali,Agriculture,8680539.0
+2020,Sumatra,Technology,13447678.0
+2020,Sumatra,Finance,7564449.0
+2020,Sumatra,Healthcare,5912243.0
+2020,Sumatra,Education,6819412.0
+2020,Sumatra,Manufacturing,8943069.0
+2020,Sumatra,Retail,5006022.0
+2020,Sumatra,Agriculture,10209959.0
+2020,Kalimantan,Technology,16802465.0
+2020,Kalimantan,Finance,6074418.0
+2020,Kalimantan,Healthcare,9534552.0
+2020,Kalimantan,Education,
+2020,Kalimantan,Manufacturing,4646745.0
+2020,Kalimantan,Retail,3201433.0
+2020,Kalimantan,Agriculture,14478111.0
+2020,Sulawesi,Technology,12133976.0
+2020,Sulawesi,Finance,16962211.0
+2020,Sulawesi,Healthcare,4729603.0
+2020,Sulawesi,Education,5492464.0
+2020,Sulawesi,Manufacturing,10437124.0
+2020,Sulawesi,Retail,13797770.0
+2020,Sulawesi,Agriculture,4973949.0
+2021,Jakarta,Technology,20349720.0
+2021,Jakarta,Finance,13508495.0
+2021,Jakarta,Healthcare,14816278.0
+2021,Jakarta,Education,8920799.0
+2021,Jakarta,Manufacturing,9054963.0
+2021,Jakarta,Retail,19070366.0
+2021,Jakarta,Agriculture,18825989.0
+2021,West Java,Technology,9738672.0
+2021,West Java,Finance,16205208.0
+2021,West Java,Healthcare,
+2021,West Java,Education,4395717.0
+2021,West Java,Manufacturing,16401053.0
+2021,West Java,Retail,11143158.0
+2021,West Java,Agriculture,8300141.0
+2021,East Java,Technology,16784721.0
+2021,East Java,Finance,9072127.0
+2021,East Java,Healthcare,
+2021,East Java,Education,12086804.0
+2021,East Java,Manufacturing,10169538.0
+2021,East Java,Retail,7262506.0
+2021,East Java,Agriculture,9367587.0
+2021,Central Java,Technology,7833859.0
+2021,Central Java,Finance,17468283.0
+2021,Central Java,Healthcare,3840357.0
+2021,Central Java,Education,14670554.0
+2021,Central Java,Manufacturing,14200679.0
+2021,Central Java,Retail,9241339.0
+2021,Central Java,Agriculture,15977870.0
+2021,Bali,Technology,13106005.0
+2021,Bali,Finance,11734023.0
+2021,Bali,Healthcare,13514631.0
+2021,Bali,Education,10897398.0
+2021,Bali,Manufacturing,9777673.0
+2021,Bali,Retail,11613973.0
+2021,Bali,Agriculture,10461467.0
+2021,Sumatra,Technology,14862118.0
+2021,Sumatra,Finance,13626512.0
+2021,Sumatra,Healthcare,14745856.0
+2021,Sumatra,Education,15113315.0
+2021,Sumatra,Manufacturing,4146557.0
+2021,Sumatra,Retail,9122184.0
+2021,Sumatra,Agriculture,16122075.0
+2021,Kalimantan,Technology,14268516.0
+2021,Kalimantan,Finance,8614174.0
+2021,Kalimantan,Healthcare,6882056.0
+2021,Kalimantan,Education,4261808.0
+2021,Kalimantan,Manufacturing,9519660.0
+2021,Kalimantan,Retail,15643623.0
+2021,Kalimantan,Agriculture,4370902.0
+2021,Sulawesi,Technology,9178415.0
+2021,Sulawesi,Finance,12721220.0
+2021,Sulawesi,Healthcare,13862291.0
+2021,Sulawesi,Education,10137824.0
+2021,Sulawesi,Manufacturing,16345013.0
+2021,Sulawesi,Retail,9012896.0
+2021,Sulawesi,Agriculture,6554937.0
+2022,Jakarta,Technology,14460436.0
+2022,Jakarta,Finance,16338016.0
+2022,Jakarta,Healthcare,6950122.0
+2022,Jakarta,Education,20062694.0
+2022,Jakarta,Manufacturing,9820365.0
+2022,Jakarta,Retail,7025989.0
+2022,Jakarta,Agriculture,8711890.0
+2022,West Java,Technology,17838453.0
+2022,West Java,Finance,14727430.0
+2022,West Java,Healthcare,5760374.0
+2022,West Java,Education,
+2022,West Java,Manufacturing,
+2022,West Java,Retail,17045972.0
+2022,West Java,Agriculture,8360580.0
+2022,East Java,Technology,13455435.0
+2022,East Java,Finance,9270058.0
+2022,East Java,Healthcare,11339006.0
+2022,East Java,Education,6307074.0
+2022,East Java,Manufacturing,6793463.0
+2022,East Java,Retail,16296879.0
+2022,East Java,Agriculture,10229875.0
+2022,Central Java,Technology,12302089.0
+2022,Central Java,Finance,7745249.0
+2022,Central Java,Healthcare,11394810.0
+2022,Central Java,Education,8420589.0
+2022,Central Java,Manufacturing,10145511.0
+2022,Central Java,Retail,3913093.0
+2022,Central Java,Agriculture,6380684.0
+2022,Bali,Technology,7997225.0
+2022,Bali,Finance,10261312.0
+2022,Bali,Healthcare,16676566.0
+2022,Bali,Education,11736379.0
+2022,Bali,Manufacturing,13022295.0
+2022,Bali,Retail,10875888.0
+2022,Bali,Agriculture,5041887.0
+2022,Sumatra,Technology,5820250.0
+2022,Sumatra,Finance,12546393.0
+2022,Sumatra,Healthcare,5170602.0
+2022,Sumatra,Education,15265814.0
+2022,Sumatra,Manufacturing,3495255.0
+2022,Sumatra,Retail,10907210.0
+2022,Sumatra,Agriculture,7314012.0
+2022,Kalimantan,Technology,14553145.0
+2022,Kalimantan,Finance,10073565.0
+2022,Kalimantan,Healthcare,9153559.0
+2022,Kalimantan,Education,10034405.0
+2022,Kalimantan,Manufacturing,3929411.0
+2022,Kalimantan,Retail,11583599.0
+2022,Kalimantan,Agriculture,11998290.0
+2022,Sulawesi,Technology,11459807.0
+2022,Sulawesi,Finance,6110143.0
+2022,Sulawesi,Healthcare,3709073.0
+2022,Sulawesi,Education,16682250.0
+2022,Sulawesi,Manufacturing,7800306.0
+2022,Sulawesi,Retail,6895129.0
+2022,Sulawesi,Agriculture,
+2023,Jakarta,Technology,16314129.0
+2023,Jakarta,Finance,15809662.0
+2023,Jakarta,Healthcare,17589772.0
+2023,Jakarta,Education,15131136.0
+2023,Jakarta,Manufacturing,13800367.0
+2023,Jakarta,Retail,12446511.0
+2023,Jakarta,Agriculture,9074074.0
+2023,West Java,Technology,12037914.0
+2023,West Java,Finance,18133700.0
+2023,West Java,Healthcare,10173656.0
+2023,West Java,Education,14484332.0
+2023,West Java,Manufacturing,4942851.0
+2023,West Java,Retail,17661684.0
+2023,West Java,Agriculture,16314613.0
+2023,East Java,Technology,14523876.0
+2023,East Java,Finance,17555641.0
+2023,East Java,Healthcare,6669877.0
+2023,East Java,Education,11591889.0
+2023,East Java,Manufacturing,7296466.0
+2023,East Java,Retail,5594290.0
+2023,East Java,Agriculture,6787365.0
+2023,Central Java,Technology,
+2023,Central Java,Finance,7698757.0
+2023,Central Java,Healthcare,
+2023,Central Java,Education,15351254.0
+2023,Central Java,Manufacturing,6009824.0
+2023,Central Java,Retail,
+2023,Central Java,Agriculture,
+2023,Bali,Technology,14826888.0
+2023,Bali,Finance,10807510.0
+2023,Bali,Healthcare,12568698.0
+2023,Bali,Education,12790111.0
+2023,Bali,Manufacturing,11284803.0
+2023,Bali,Retail,8562376.0
+2023,Bali,Agriculture,4692817.0
+2023,Sumatra,Technology,
+2023,Sumatra,Finance,10076196.0
+2023,Sumatra,Healthcare,8804144.0
+2023,Sumatra,Education,6906507.0
+2023,Sumatra,Manufacturing,16106349.0
+2023,Sumatra,Retail,16440714.0
+2023,Sumatra,Agriculture,3685554.0
+2023,Kalimantan,Technology,16959098.0
+2023,Kalimantan,Finance,14535944.0
+2023,Kalimantan,Healthcare,7734451.0
+2023,Kalimantan,Education,9901242.0
+2023,Kalimantan,Manufacturing,7935120.0
+2023,Kalimantan,Retail,4590979.0
+2023,Kalimantan,Agriculture,14115975.0
+2023,Sulawesi,Technology,18294640.0
+2023,Sulawesi,Finance,17456943.0
+2023,Sulawesi,Healthcare,6032151.0
+2023,Sulawesi,Education,
+2023,Sulawesi,Manufacturing,13843591.0
+2023,Sulawesi,Retail,7805367.0
+2023,Sulawesi,Agriculture,12359634.0
