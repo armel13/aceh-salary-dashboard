@@ -1,0 +1,346 @@
+region,year,sector,salary
+Kabupaten Simeulue,2019,pertanian,1482823
+Kabupaten Aceh Singkil,2019,pertanian,2413048
+Kabupaten Aceh Selatan,2019,pertanian,1796340
+Kabupaten Aceh Tenggara,2019,pertanian,1074831
+Kabupaten Aceh Timur,2019,pertanian,1788561
+Kabupaten Aceh Tengah,2019,pertanian,1820175
+Kabupaten Aceh Barat,2019,pertanian,2378881
+Kabupaten Aceh Besar,2019,pertanian,1421367
+Kabupaten Pidie,2019,pertanian,2342953
+Kabupaten Bireuen,2019,pertanian,936949
+Kabupaten Aceh Utara,2019,pertanian,1465475
+Kabupatan Aceh Barat Daya,2019,pertanian,1729102
+Kabupaten Gayo Lues,2019,pertanian,951994
+Kabupaten Aceh Tamiang,2019,pertanian,1898690
+Kabupaten Nagan Raya,2019,pertanian,2344224
+Kabupaten Aceh Jaya,2019,pertanian,2281838
+Kabupaten Bener Meriah,2019,pertanian,1308649
+Kabupaten Pidie Jaya,2019,pertanian,2473177
+Kota Banda Aceh,2019,pertanian,1542579
+Kota Sabang,2019,pertanian,2504959
+Kota Langsa,2019,pertanian,1669180
+Kota Lhokseumawe,2019,pertanian,1945476
+Kota Subulussalam,2019,pertanian,1315127
+Kabupaten Simeulue,2019,industri,2044354
+Kabupaten Aceh Singkil,2019,industri,1901682
+Kabupaten Aceh Selatan,2019,industri,2459254
+Kabupaten Aceh Tenggara,2019,industri,1772349
+Kabupaten Aceh Timur,2019,industri,2614183
+Kabupaten Aceh Tengah,2019,industri,2369064
+Kabupaten Aceh Barat,2019,industri,1946411
+Kabupaten Aceh Besar,2019,industri,1903741
+Kabupaten Pidie,2019,industri,1725334
+Kabupaten Bireuen,2019,industri,1937011
+Kabupaten Aceh Utara,2019,industri,1678201
+Kabupatan Aceh Barat Daya,2019,industri,2533131
+Kabupaten Gayo Lues,2019,industri,2447039
+Kabupaten Aceh Tamiang,2019,industri,1989224
+Kabupaten Nagan Raya,2019,industri,1610734
+Kabupaten Aceh Jaya,2019,industri,2795486
+Kabupaten Bener Meriah,2019,industri,1692977
+Kabupaten Pidie Jaya,2019,industri,3559842
+Kota Banda Aceh,2019,industri,2438567
+Kota Sabang,2019,industri,2557903
+Kota Langsa,2019,industri,3100637
+Kota Lhokseumawe,2019,industri,2495595
+Kota Subulussalam,2019,industri,1875607
+Kabupaten Simeulue,2019,jasa,2348839
+Kabupaten Aceh Singkil,2019,jasa,2354661
+Kabupaten Aceh Selatan,2019,jasa,2794942
+Kabupaten Aceh Tenggara,2019,jasa,2021085
+Kabupaten Aceh Timur,2019,jasa,2598724
+Kabupaten Aceh Tengah,2019,jasa,2531095
+Kabupaten Aceh Barat,2019,jasa,2826950
+Kabupaten Aceh Besar,2019,jasa,2370632
+Kabupaten Pidie,2019,jasa,2028719
+Kabupaten Bireuen,2019,jasa,2211193
+Kabupaten Aceh Utara,2019,jasa,2417279
+Kabupatan Aceh Barat Daya,2019,jasa,2715598
+Kabupaten Gayo Lues,2019,jasa,1947519
+Kabupaten Aceh Tamiang,2019,jasa,2768584
+Kabupaten Nagan Raya,2019,jasa,2282713
+Kabupaten Aceh Jaya,2019,jasa,2538806
+Kabupaten Bener Meriah,2019,jasa,2014477
+Kabupaten Pidie Jaya,2019,jasa,3656900
+Kota Banda Aceh,2019,jasa,2905904
+Kota Sabang,2019,jasa,2312265
+Kota Langsa,2019,jasa,2467289
+Kota Lhokseumawe,2019,jasa,1959396
+Kota Subulussalam,2019,jasa,1326160
+Kabupaten Simeulue,2020,pertanian,2243457
+Kabupaten Aceh Singkil,2020,pertanian,1475398
+Kabupaten Aceh Selatan,2020,pertanian,805567
+Kabupaten Aceh Tenggara,2020,pertanian,1894925
+Kabupaten Aceh Timur,2020,pertanian,1156019
+Kabupaten Aceh Tengah,2020,pertanian,2580134
+Kabupaten Aceh Barat,2020,pertanian,1394335
+Kabupaten Aceh Besar,2020,pertanian,1377256
+Kabupaten Pidie,2020,pertanian,839634
+Kabupaten Bireuen,2020,pertanian,1618682
+Kabupaten Aceh Utara,2020,pertanian,1643118
+Kabupatan Aceh Barat Daya,2020,pertanian,762362
+Kabupaten Gayo Lues,2020,pertanian,1911846
+Kabupaten Aceh Tamiang,2020,pertanian,2536483
+Kabupaten Nagan Raya,2020,pertanian,1487789
+Kabupaten Aceh Jaya,2020,pertanian,500
+Kabupaten Bener Meriah,2020,pertanian,1527525
+Kabupaten Pidie Jaya,2020,pertanian,2300623
+Kota Banda Aceh,2020,pertanian,1409645
+Kota Sabang,2020,pertanian,2975417
+Kota Langsa,2020,pertanian,1749691
+Kota Lhokseumawe,2020,pertanian,1529190
+Kota Subulussalam,2020,pertanian,2449070
+Kabupaten Simeulue,2020,industri,1779862
+Kabupaten Aceh Singkil,2020,industri,1693141
+Kabupaten Aceh Selatan,2020,industri,1862641
+Kabupaten Aceh Tenggara,2020,industri,1548558
+Kabupaten Aceh Timur,2020,industri,2105966
+Kabupaten Aceh Tengah,2020,industri,2493219
+Kabupaten Aceh Barat,2020,industri,1905202
+Kabupaten Aceh Besar,2020,industri,1589730
+Kabupaten Pidie,2020,industri,1294636
+Kabupaten Bireuen,2020,industri,1736862
+Kabupaten Aceh Utara,2020,industri,1842869
+Kabupatan Aceh Barat Daya,2020,industri,2000453
+Kabupaten Gayo Lues,2020,industri,2432932
+Kabupaten Aceh Tamiang,2020,industri,2846997
+Kabupaten Nagan Raya,2020,industri,1844308
+Kabupaten Aceh Jaya,2020,industri,2742924
+Kabupaten Bener Meriah,2020,industri,1649315
+Kabupaten Pidie Jaya,2020,industri,2907875
+Kota Banda Aceh,2020,industri,2423903
+Kota Sabang,2020,industri,2376545
+Kota Langsa,2020,industri,3450075
+Kota Lhokseumawe,2020,industri,2868759
+Kota Subulussalam,2020,industri,2403111
+Kabupaten Simeulue,2020,jasa,2152888
+Kabupaten Aceh Singkil,2020,jasa,2416305
+Kabupaten Aceh Selatan,2020,jasa,2547134
+Kabupaten Aceh Tenggara,2020,jasa,1876862
+Kabupaten Aceh Timur,2020,jasa,2776022
+Kabupaten Aceh Tengah,2020,jasa,2771105
+Kabupaten Aceh Barat,2020,jasa,2765814
+Kabupaten Aceh Besar,2020,jasa,2336858
+Kabupaten Pidie,2020,jasa,2013022
+Kabupaten Bireuen,2020,jasa,2049427
+Kabupaten Aceh Utara,2020,jasa,2182880
+Kabupatan Aceh Barat Daya,2020,jasa,2835768
+Kabupaten Gayo Lues,2020,jasa,2077437
+Kabupaten Aceh Tamiang,2020,jasa,3344967
+Kabupaten Nagan Raya,2020,jasa,2410819
+Kabupaten Aceh Jaya,2020,jasa,2657634
+Kabupaten Bener Meriah,2020,jasa,2312607
+Kabupaten Pidie Jaya,2020,jasa,3648274
+Kota Banda Aceh,2020,jasa,3306105
+Kota Sabang,2020,jasa,2724071
+Kota Langsa,2020,jasa,2638114
+Kota Lhokseumawe,2020,jasa,2035401
+Kota Subulussalam,2020,jasa,1048214
+Kabupaten Simeulue,2021,pertanian,1920540
+Kabupaten Aceh Singkil,2021,pertanian,1378067
+Kabupaten Aceh Selatan,2021,pertanian,1122793
+Kabupaten Aceh Tenggara,2021,pertanian,1540041
+Kabupaten Aceh Timur,2021,pertanian,1025243
+Kabupaten Aceh Tengah,2021,pertanian,2176172
+Kabupaten Aceh Barat,2021,pertanian,1358111
+Kabupaten Aceh Besar,2021,pertanian,1372481
+Kabupaten Pidie,2021,pertanian,95185
+Kabupaten Bireuen,2021,pertanian,1577712
+Kabupaten Aceh Utara,2021,pertanian,1615474
+Kabupatan Aceh Barat Daya,2021,pertanian,1143818
+Kabupaten Gayo Lues,2021,pertanian,1444162
+Kabupaten Aceh Tamiang,2021,pertanian,2334916
+Kabupaten Nagan Raya,2021,pertanian,1241929
+Kabupaten Aceh Jaya,2021,pertanian,1099003
+Kabupaten Bener Meriah,2021,pertanian,1269934
+Kabupaten Pidie Jaya,2021,pertanian,1924704
+Kota Banda Aceh,2021,pertanian,1123530
+Kota Sabang,2021,pertanian,1792400
+Kota Langsa,2021,pertanian,1401648
+Kota Lhokseumawe,2021,pertanian,1467916
+Kota Subulussalam,2021,pertanian,1394427
+Kabupaten Simeulue,2021,industri,1397304
+Kabupaten Aceh Singkil,2021,industri,1549309
+Kabupaten Aceh Selatan,2021,industri,1081199
+Kabupaten Aceh Tenggara,2021,industri,1802793
+Kabupaten Aceh Timur,2021,industri,1829528
+Kabupaten Aceh Tengah,2021,industri,2028570
+Kabupaten Aceh Barat,2021,industri,2150030
+Kabupaten Aceh Besar,2021,industri,1078813
+Kabupaten Pidie,2021,industri,1251024
+Kabupaten Bireuen,2021,industri,2086115
+Kabupaten Aceh Utara,2021,industri,1253898
+Kabupatan Aceh Barat Daya,2021,industri,1159171
+Kabupaten Gayo Lues,2021,industri,2345690
+Kabupaten Aceh Tamiang,2021,industri,1706287
+Kabupaten Nagan Raya,2021,industri,1125879
+Kabupaten Aceh Jaya,2021,industri,1963913
+Kabupaten Bener Meriah,2021,industri,1751014
+Kabupaten Pidie Jaya,2021,industri,3178307
+Kota Banda Aceh,2021,industri,1670284
+Kota Sabang,2021,industri,2011029
+Kota Langsa,2021,industri,2911004
+Kota Lhokseumawe,2021,industri,2094347
+Kota Subulussalam,2021,industri,2220676
+Kabupaten Simeulue,2021,jasa,1988612
+Kabupaten Aceh Singkil,2021,jasa,1896540
+Kabupaten Aceh Selatan,2021,jasa,1833833
+Kabupaten Aceh Tenggara,2021,jasa,1859732
+Kabupaten Aceh Timur,2021,jasa,2226403
+Kabupaten Aceh Tengah,2021,jasa,2412513
+Kabupaten Aceh Barat,2021,jasa,2590562
+Kabupaten Aceh Besar,2021,jasa,1970815
+Kabupaten Pidie,2021,jasa,1776673
+Kabupaten Bireuen,2021,jasa,2030373
+Kabupaten Aceh Utara,2021,jasa,1974846
+Kabupatan Aceh Barat Daya,2021,jasa,2434660
+Kabupaten Gayo Lues,2021,jasa,1820974
+Kabupaten Aceh Tamiang,2021,jasa,2788135
+Kabupaten Nagan Raya,2021,jasa,2179745
+Kabupaten Aceh Jaya,2021,jasa,2217085
+Kabupaten Bener Meriah,2021,jasa,2117248
+Kabupaten Pidie Jaya,2021,jasa,2999219
+Kota Banda Aceh,2021,jasa,2640579
+Kota Sabang,2021,jasa,2427760
+Kota Langsa,2021,jasa,2282922
+Kota Lhokseumawe,2021,jasa,1629676
+Kota Subulussalam,2021,jasa,1781505
+Kabupaten Simeulue,2022,pertanian,2264502
+Kabupaten Aceh Singkil,2022,pertanian,2375585
+Kabupaten Aceh Selatan,2022,pertanian,1620960
+Kabupaten Aceh Tenggara,2022,pertanian,2071730
+Kabupaten Aceh Timur,2022,pertanian,2652444
+Kabupaten Aceh Tengah,2022,pertanian,2438917
+Kabupaten Aceh Barat,2022,pertanian,2537542
+Kabupaten Aceh Besar,2022,pertanian,1258567
+Kabupaten Pidie,2022,pertanian,1825745
+Kabupaten Bireuen,2022,pertanian,2107133
+Kabupaten Aceh Utara,2022,pertanian,2219229
+Kabupatan Aceh Barat Daya,2022,pertanian,885028
+Kabupaten Gayo Lues,2022,pertanian,1965671
+Kabupaten Aceh Tamiang,2022,pertanian,4074649
+Kabupaten Nagan Raya,2022,pertanian,1831128
+Kabupaten Aceh Jaya,2022,pertanian,2607781
+Kabupaten Bener Meriah,2022,pertanian,1425883
+Kabupaten Pidie Jaya,2022,pertanian,2358108
+Kota Banda Aceh,2022,pertanian,1533005
+Kota Sabang,2022,pertanian,2014069
+Kota Langsa,2022,pertanian,1781809
+Kota Lhokseumawe,2022,pertanian,2194707
+Kota Subulussalam,2022,pertanian,1783849
+Kabupaten Simeulue,2022,industri,2668931
+Kabupaten Aceh Singkil,2022,industri,1549174
+Kabupaten Aceh Selatan,2022,industri,2899743
+Kabupaten Aceh Tenggara,2022,industri,2503386
+Kabupaten Aceh Timur,2022,industri,3587079
+Kabupaten Aceh Tengah,2022,industri,4522617
+Kabupaten Aceh Barat,2022,industri,2265258
+Kabupaten Aceh Besar,2022,industri,1551627
+Kabupaten Pidie,2022,industri,1891944
+Kabupaten Bireuen,2022,industri,2156525
+Kabupaten Aceh Utara,2022,industri,2350269
+Kabupatan Aceh Barat Daya,2022,industri,1853556
+Kabupaten Gayo Lues,2022,industri,2901109
+Kabupaten Aceh Tamiang,2022,industri,3008778
+Kabupaten Nagan Raya,2022,industri,2108798
+Kabupaten Aceh Jaya,2022,industri,2081379
+Kabupaten Bener Meriah,2022,industri,2001261
+Kabupaten Pidie Jaya,2022,industri,4297763
+Kota Banda Aceh,2022,industri,1524928
+Kota Sabang,2022,industri,2749667
+Kota Langsa,2022,industri,4072069
+Kota Lhokseumawe,2022,industri,2660591
+Kota Subulussalam,2022,industri,2015752
+Kabupaten Simeulue,2022,jasa,2052204
+Kabupaten Aceh Singkil,2022,jasa,2416974
+Kabupaten Aceh Selatan,2022,jasa,2684393
+Kabupaten Aceh Tenggara,2022,jasa,2131293
+Kabupaten Aceh Timur,2022,jasa,2969535
+Kabupaten Aceh Tengah,2022,jasa,3528539
+Kabupaten Aceh Barat,2022,jasa,2685675
+Kabupaten Aceh Besar,2022,jasa,1960232
+Kabupaten Pidie,2022,jasa,2165229
+Kabupaten Bireuen,2022,jasa,2234089
+Kabupaten Aceh Utara,2022,jasa,2239449
+Kabupatan Aceh Barat Daya,2022,jasa,2608792
+Kabupaten Gayo Lues,2022,jasa,2210623
+Kabupaten Aceh Tamiang,2022,jasa,3144274
+Kabupaten Nagan Raya,2022,jasa,2599232
+Kabupaten Aceh Jaya,2022,jasa,2146388
+Kabupaten Bener Meriah,2022,jasa,2597029
+Kabupaten Pidie Jaya,2022,jasa,3471205
+Kota Banda Aceh,2022,jasa,2686765
+Kota Sabang,2022,jasa,2821416
+Kota Langsa,2022,jasa,2744125
+Kota Lhokseumawe,2022,jasa,2232007
+Kota Subulussalam,2022,jasa,1056261
+Kabupaten Simeulue,2023,pertanian,2484812
+Kabupaten Aceh Singkil,2023,pertanian,1936736
+Kabupaten Aceh Selatan,2023,pertanian,3372229
+Kabupaten Aceh Tenggara,2023,pertanian,2396631
+Kabupaten Aceh Timur,2023,pertanian,1078526
+Kabupaten Aceh Tengah,2023,pertanian,2976905
+Kabupaten Aceh Barat,2023,pertanian,1696536
+Kabupaten Aceh Besar,2023,pertanian,4329396
+Kabupaten Pidie,2023,pertanian,2014710
+Kabupaten Bireuen,2023,pertanian,2815775
+Kabupaten Aceh Utara,2023,pertanian,2495201
+Kabupatan Aceh Barat Daya,2023,pertanian,1217508
+Kabupaten Gayo Lues,2023,pertanian,2456712
+Kabupaten Aceh Tamiang,2023,pertanian,4081987
+Kabupaten Nagan Raya,2023,pertanian,2026439
+Kabupaten Aceh Jaya,2023,pertanian,2227506
+Kabupaten Bener Meriah,2023,pertanian,1771648
+Kabupaten Pidie Jaya,2023,pertanian,1955663
+Kota Banda Aceh,2023,pertanian,1957490
+Kota Sabang,2023,pertanian,2089550
+Kota Langsa,2023,pertanian,3203175
+Kota Lhokseumawe,2023,pertanian,2064349
+Kota Subulussalam,2023,pertanian,1538153
+Kabupaten Simeulue,2023,industri,2611943
+Kabupaten Aceh Singkil,2023,industri,1516098
+Kabupaten Aceh Selatan,2023,industri,1065616
+Kabupaten Aceh Tenggara,2023,industri,2779283
+Kabupaten Aceh Timur,2023,industri,3354756
+Kabupaten Aceh Tengah,2023,industri,4526889
+Kabupaten Aceh Barat,2023,industri,3670316
+Kabupaten Aceh Besar,2023,industri,1802148
+Kabupaten Pidie,2023,industri,2950935
+Kabupaten Bireuen,2023,industri,2217673
+Kabupaten Aceh Utara,2023,industri,2827798
+Kabupatan Aceh Barat Daya,2023,industri,5500000
+Kabupaten Gayo Lues,2023,industri,2635165
+Kabupaten Aceh Tamiang,2023,industri,4773811
+Kabupaten Nagan Raya,2023,industri,2002849
+Kabupaten Aceh Jaya,2023,industri,3011260
+Kabupaten Bener Meriah,2023,industri,1714598
+Kabupaten Pidie Jaya,2023,industri,3340702
+Kota Banda Aceh,2023,industri,2715446
+Kota Sabang,2023,industri,2589491
+Kota Langsa,2023,industri,3080822
+Kota Lhokseumawe,2023,industri,2948902
+Kota Subulussalam,2023,industri,2283572
+Kabupaten Simeulue,2023,jasa,2216247
+Kabupaten Aceh Singkil,2023,jasa,2252617
+Kabupaten Aceh Selatan,2023,jasa,2560288
+Kabupaten Aceh Tenggara,2023,jasa,2120709
+Kabupaten Aceh Timur,2023,jasa,2801358
+Kabupaten Aceh Tengah,2023,jasa,3155680
+Kabupaten Aceh Barat,2023,jasa,2624666
+Kabupaten Aceh Besar,2023,jasa,2493440
+Kabupaten Pidie,2023,jasa,2754278
+Kabupaten Bireuen,2023,jasa,3059328
+Kabupaten Aceh Utara,2023,jasa,2421106
+Kabupatan Aceh Barat Daya,2023,jasa,2495293
+Kabupaten Gayo Lues,2023,jasa,2915302
+Kabupaten Aceh Tamiang,2023,jasa,3328700
+Kabupaten Nagan Raya,2023,jasa,2488618
+Kabupaten Aceh Jaya,2023,jasa,2494697
+Kabupaten Bener Meriah,2023,jasa,3155609
+Kabupaten Pidie Jaya,2023,jasa,4230874
+Kota Banda Aceh,2023,jasa,3061883
+Kota Sabang,2023,jasa,3029990
+Kota Langsa,2023,jasa,3159236
+Kota Lhokseumawe,2023,jasa,2710013
+Kota Subulussalam,2023,jasa,1335188
